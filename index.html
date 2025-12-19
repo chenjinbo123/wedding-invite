@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#fff6f2" />
+    <title>陈金波 & 刘珊珊 · 婚礼邀请函</title>
+    <meta
+      name="description"
+      content="诚挚邀请您于 2026年2月22日 18:00 莅临 绿岛生态园宴会中心，共赴喜宴。"
+    />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="陈金波 & 刘珊珊 · 婚礼邀请函" />
+    <meta
+      property="og:description"
+      content="2026年2月22日（周日）18:00 · 绿岛生态园宴会中心 · 恭候光临"
+    />
+    <meta property="og:image" content="assets/share.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta itemprop="name" content="陈金波 & 刘珊珊 · 婚礼邀请函" />
+    <meta itemprop="image" content="assets/share.png" />
+
+    <link rel="icon" href="assets/icon.png" sizes="256x256" />
+    <link rel="apple-touch-icon" href="assets/icon.png" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg" aria-hidden="true"></div>
+
+    <main class="container">
+      <header class="hero" role="banner">
+        <p class="eyebrow">Wedding Invitation</p>
+        <h1 class="names">
+          <span id="groom">陈金波</span>
+          <span class="amp">&amp;</span>
+          <span id="bride">刘珊珊</span>
+        </h1>
+        <p class="headline">诚挚邀请您见证我们的幸福时刻</p>
+
+        <section class="card" aria-label="婚礼信息">
+          <div class="info-grid">
+            <div class="info-item">
+              <div class="info-label">日期</div>
+              <div class="info-value" id="dateText">2026年2月22日（周日）</div>
+            </div>
+            <div class="info-item">
+              <div class="info-label">时间</div>
+              <div class="info-value" id="timeText">下午 6:00</div>
+            </div>
+            <div class="info-item span-2">
+              <div class="info-label">地点</div>
+              <div class="info-value" id="venueText">绿岛生态园宴会中心</div>
+            </div>
+            <div class="info-item span-2">
+              <div class="info-label">地址</div>
+              <div class="info-value" id="addressText">
+                盐城市大丰区通港大道与丰华北路交叉口东北140米
+              </div>
+            </div>
+          </div>
+
+          <div class="actions">
+            <a class="btn primary" id="btnMap" href="#" rel="noopener">
+              一键导航
+            </a>
+            <button class="btn" type="button" id="btnCopy">
+              复制地址
+            </button>
+          </div>
+        </section>
+
+        <div class="scroll-hint" aria-hidden="true">
+          <span class="scroll-dot"></span>
+          <span class="scroll-text">向下滑动</span>
+        </div>
+      </header>
+
+      <section class="section">
+        <h2 class="section-title">邀请</h2>
+        <p class="invitation" id="invitationText">
+          谨定于 2026年2月22日（周日）18:00，在绿岛生态园宴会中心设宴，诚挚邀请您与家人拨冗莅临，共同分享我们的喜悦与幸福。期待您的光临！
+        </p>
+        <p class="signature">
+          <span id="signatureNames">陈金波 &amp; 刘珊珊</span>
+          <span class="signature-suffix">敬邀</span>
+        </p>
+      </section>
+
+      <section class="section">
+        <h2 class="section-title">倒计时</h2>
+        <div class="countdown" role="group" aria-label="距离婚礼倒计时">
+          <div class="count-item">
+            <div class="count-num" id="cdDays">0</div>
+            <div class="count-label">天</div>
+          </div>
+          <div class="count-item">
+            <div class="count-num" id="cdHours">0</div>
+            <div class="count-label">小时</div>
+          </div>
+          <div class="count-item">
+            <div class="count-num" id="cdMinutes">0</div>
+            <div class="count-label">分钟</div>
+          </div>
+          <div class="count-item">
+            <div class="count-num" id="cdSeconds">0</div>
+            <div class="count-label">秒</div>
+          </div>
+        </div>
+        <p class="countdown-note" id="countdownNote"></p>
+      </section>
+
+      <section class="section muted">
+        <h2 class="section-title">温馨提示</h2>
+        <ul class="tips">
+          <li>建议提前 20 分钟到场，方便入席。</li>
+          <li>点击「一键导航」可直接跳转到高德地图。</li>
+          <li>照片与音乐后续可随时添加到请柬中。</li>
+        </ul>
+      </section>
+
+      <footer class="footer">
+        <div class="footer-line"></div>
+        <p class="footer-text">愿你我同喜同乐 · 恭候光临</p>
+      </footer>
+    </main>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <noscript>
+      <div class="noscript">请开启浏览器的 JavaScript 以查看倒计时等功能。</div>
+    </noscript>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
